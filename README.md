@@ -45,13 +45,21 @@ There are six checks: the two supplied examples and our four new cases.
 
 ## Team
 
-| Name | Role | Proposed personal branch |
-| --- | --- | --- |
-| Basil Al-Shihabi — باسل الشهابي | Product Owner | `docs-basil` |
-| احمد سندي | Software Developer | `fix-ahmed-sindi` |
-| باسم هاشم | QA Tester | `bug-basem-hashim` |
-| احمد الغامدي | QA Engineer | `tests-ahmed-alghamdi` |
+| Name | Role | Proposed personal branch | GitHub username |
+| --- | --- | --- | --- |
+| باسل الشهابي | Product Owner | `docs-basil` | `b0555188196-boop` |
+| احمد سندي | Software Developer | `fix-ahmed-sindi` | `250531-ai` |
+| باسم هاشم | QA Tester | `bug-basem-hashim` | `baezxv535-create` |
+| احمد الغامدي | QA Engineer | `tests-ahmed-alghamdi` | `ahmedalthfed-pixel` |
 
-The roles are the team's proposed division of work. Repository: https://github.com/b0555188196-boop/rp05-final-group-order
-Basil's GitHub username is b0555188196-boop. Teammate usernames are pending confirmation. The docs-basil branch contains Basil's prepared changes. The other personal
-branches are proposed; teammate contributions and approvals remain to be completed.
+Repository: https://github.com/b0555188196-boop/rp05-final-group-order
+
+All four GitHub usernames were supplied by the team. Collaborator invitations
+were sent to 250531-ai, ahmedalthfed-pixel and baezxv535-create.
+The branches listed above are the planned personal branches; their existence
+does not imply each teammate has contributed or reviewed the work yet.
+
+This publication is being completed at the owner's request before teammate
+reviews. No teammate approvals or contributions are claimed. The coursework's
+remaining collaboration requirements still need to be completed.
+
